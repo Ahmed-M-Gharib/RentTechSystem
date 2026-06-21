@@ -1,3 +1,5 @@
+<img width="769" height="511" alt="image" src="https://github.com/user-attachments/assets/ce7640c7-5dd6-4cf7-b76f-c15b8afdcff3" />
+
  Rent Tech Cloud Adapted System
 
 A Cloud-Adapted Equipment Rental Management System featuring a dynamic billing engine. Built with C# and architected for scalable deployment on AWS infrastructure.
